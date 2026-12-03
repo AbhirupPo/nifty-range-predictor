@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "source": "combined_live_order_logs",
   "summary": {
-    "total_pnl": 99609.25,
-    "total_return_pct": 24.9,
+    "total_pnl": 102859.25,
+    "total_return_pct": 25.71,
     "capital_base": 400000.0,
-    "trade_count": 821,
-    "win_rate_pct": 48.96,
-    "average_pnl": -21.26,
+    "trade_count": 822,
+    "win_rate_pct": 48.91,
+    "average_pnl": -21.69,
     "best_trade": 3802.5,
     "worst_trade": -5362.5
   },
   "strategies": {
     "range_strangle": {
-      "total_pnl": 114650.25,
-      "total_return_pct": 57.33,
+      "total_pnl": 117900.25,
+      "total_return_pct": 58.95,
       "capital_base": 200000.0,
-      "trade_count": 602,
-      "win_rate_pct": 48.84,
-      "average_pnl": -4.01,
+      "trade_count": 603,
+      "win_rate_pct": 48.76,
+      "average_pnl": -4.62,
       "best_trade": 3802.5,
       "worst_trade": -5362.5
     },
@@ -796,6 +796,13 @@
       "open_mtm": 67590.25,
       "cumulative_pnl": 99609.25,
       "return_pct": 24.9
+    },
+    {
+      "date": "2026-12-03",
+      "cash": 31300.75,
+      "open_mtm": 71558.5,
+      "cumulative_pnl": 102859.25,
+      "return_pct": 25.71
     }
   ],
   "trades": [
@@ -12292,6 +12299,20 @@
       "exit_time": "2026-12-02T11:45:06.933450+05:30",
       "entry_order_no": "261202000114378.0",
       "exit_order_no": "261202000218057.0"
+    },
+    {
+      "date": "2026-12-03",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY26D1526600CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 42.4,
+      "exit_price": 48.15,
+      "pnl": -373.75,
+      "entry_time": "2026-12-02T11:45:09.413825+05:30",
+      "exit_time": "2026-12-03T09:15:11.023354+05:30",
+      "entry_order_no": "261202000218103.0",
+      "exit_order_no": "261203000008301.0"
     }
   ],
   "open_positions": [
@@ -12334,36 +12355,36 @@
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D0825000PE",
       "quantity": -65,
-      "latest_price": 22.5,
-      "open_mtm": -1462.5
+      "latest_price": 13.25,
+      "open_mtm": -861.25
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D0825300PE",
       "quantity": -65,
-      "latest_price": 65.5,
-      "open_mtm": -4257.5
+      "latest_price": 44.4,
+      "open_mtm": -2886.0
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D0826700CE",
       "quantity": -65,
-      "latest_price": 7.2,
-      "open_mtm": -468.0
+      "latest_price": 3.0,
+      "open_mtm": -195.0
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D1524850PE",
       "quantity": -65,
-      "latest_price": 52.95,
-      "open_mtm": -3441.75
+      "latest_price": 41.05,
+      "open_mtm": -2668.25
     },
     {
       "strategy": "Range Strangle",
-      "symbol": "NIFTY26D1526600CE",
+      "symbol": "NIFTY26D1526700CE",
       "quantity": -65,
-      "latest_price": 39.75,
-      "open_mtm": -2583.75
+      "latest_price": 25.15,
+      "open_mtm": -1634.75
     },
     {
       "strategy": "Range Strangle",
@@ -12416,7 +12437,7 @@
     }
   ],
   "audit": {
-    "successful_order_count": 1661,
+    "successful_order_count": 1663,
     "failed_order_count_by_strategy": {
       "Range Strangle": 54,
       "ATM Imbalance": 10
