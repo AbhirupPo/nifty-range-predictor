@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-10",
   "source": "combined_live_order_logs",
   "summary": {
-    "total_pnl": 108374.5,
-    "total_return_pct": 27.09,
+    "total_pnl": 111728.5,
+    "total_return_pct": 27.93,
     "capital_base": 400000.0,
     "trade_count": 825,
     "win_rate_pct": 49.09,
@@ -13,8 +13,8 @@
   },
   "strategies": {
     "range_strangle": {
-      "total_pnl": 123415.5,
-      "total_return_pct": 61.71,
+      "total_pnl": 126769.5,
+      "total_return_pct": 63.38,
       "capital_base": 200000.0,
       "trade_count": 606,
       "win_rate_pct": 49.01,
@@ -814,9 +814,30 @@
     {
       "date": "2026-12-07",
       "cash": 35230.0,
-      "open_mtm": 73144.5,
-      "cumulative_pnl": 108374.5,
-      "return_pct": 27.09
+      "open_mtm": 74480.25,
+      "cumulative_pnl": 109710.25,
+      "return_pct": 27.43
+    },
+    {
+      "date": "2026-12-08",
+      "cash": 35230.0,
+      "open_mtm": 75481.25,
+      "cumulative_pnl": 110711.25,
+      "return_pct": 27.68
+    },
+    {
+      "date": "2026-12-09",
+      "cash": 35230.0,
+      "open_mtm": 75835.5,
+      "cumulative_pnl": 111065.5,
+      "return_pct": 27.77
+    },
+    {
+      "date": "2026-12-10",
+      "cash": 35230.0,
+      "open_mtm": 76498.5,
+      "cumulative_pnl": 111728.5,
+      "return_pct": 27.93
     }
   ],
   "trades": [
@@ -12411,36 +12432,36 @@
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D0825000PE",
       "quantity": -65,
-      "latest_price": 1.85,
-      "open_mtm": -120.25
+      "latest_price": 0.05,
+      "open_mtm": -3.25
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D0825300PE",
       "quantity": -65,
-      "latest_price": 3.1,
-      "open_mtm": -201.5
+      "latest_price": 0.05,
+      "open_mtm": -3.25
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D0826700CE",
       "quantity": -65,
-      "latest_price": 0.65,
-      "open_mtm": -42.25
+      "latest_price": 0.05,
+      "open_mtm": -3.25
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D2224950PE",
       "quantity": -65,
-      "latest_price": 64.9,
-      "open_mtm": -4218.5
+      "latest_price": 35.05,
+      "open_mtm": -2278.25
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D2226850CE",
       "quantity": -65,
-      "latest_price": 31.95,
-      "open_mtm": -2076.75
+      "latest_price": 15.65,
+      "open_mtm": -1017.25
     },
     {
       "strategy": "Range Strangle",
