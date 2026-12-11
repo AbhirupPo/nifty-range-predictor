@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10",
-  "training_start": "2019-12-13",
-  "training_end": "2026-12-10",
+  "last_updated": "2026-12-11",
+  "training_start": "2019-12-16",
+  "training_end": "2026-12-11",
   "rows_total_raw": 1738,
   "rows_used_for_modelling": 1737,
   "return_deciles": 10,

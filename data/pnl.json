@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "source": "combined_live_order_logs",
   "summary": {
-    "total_pnl": 111728.5,
-    "total_return_pct": 27.93,
+    "total_pnl": 112209.5,
+    "total_return_pct": 28.05,
     "capital_base": 400000.0,
     "trade_count": 825,
     "win_rate_pct": 49.09,
@@ -13,8 +13,8 @@
   },
   "strategies": {
     "range_strangle": {
-      "total_pnl": 126769.5,
-      "total_return_pct": 63.38,
+      "total_pnl": 127250.5,
+      "total_return_pct": 63.63,
       "capital_base": 200000.0,
       "trade_count": 606,
       "win_rate_pct": 49.01,
@@ -838,6 +838,13 @@
       "open_mtm": 76498.5,
       "cumulative_pnl": 111728.5,
       "return_pct": 27.93
+    },
+    {
+      "date": "2026-12-11",
+      "cash": 35230.0,
+      "open_mtm": 76979.5,
+      "cumulative_pnl": 112209.5,
+      "return_pct": 28.05
     }
   ],
   "trades": [
@@ -12453,15 +12460,15 @@
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D2224950PE",
       "quantity": -65,
-      "latest_price": 35.05,
-      "open_mtm": -2278.25
+      "latest_price": 22.65,
+      "open_mtm": -1472.25
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D2226850CE",
       "quantity": -65,
-      "latest_price": 15.65,
-      "open_mtm": -1017.25
+      "latest_price": 20.65,
+      "open_mtm": -1342.25
     },
     {
       "strategy": "Range Strangle",
