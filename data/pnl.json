@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "source": "combined_live_order_logs",
   "summary": {
-    "total_pnl": 114887.5,
-    "total_return_pct": 28.72,
+    "total_pnl": 108647.5,
+    "total_return_pct": 27.16,
     "capital_base": 400000.0,
-    "trade_count": 825,
-    "win_rate_pct": 49.09,
-    "average_pnl": -16.81,
+    "trade_count": 842,
+    "win_rate_pct": 49.17,
+    "average_pnl": -16.57,
     "best_trade": 3802.5,
     "worst_trade": -5362.5
   },
   "strategies": {
     "range_strangle": {
-      "total_pnl": 129928.5,
-      "total_return_pct": 64.96,
+      "total_pnl": 123688.5,
+      "total_return_pct": 61.84,
       "capital_base": 200000.0,
-      "trade_count": 606,
-      "win_rate_pct": 49.01,
-      "average_pnl": 1.94,
+      "trade_count": 623,
+      "win_rate_pct": 49.12,
+      "average_pnl": 1.75,
       "best_trade": 3802.5,
       "worst_trade": -5362.5
     },
@@ -814,79 +814,23 @@
     {
       "date": "2026-12-07",
       "cash": 35230.0,
-      "open_mtm": 74480.25,
-      "cumulative_pnl": 109710.25,
-      "return_pct": 27.43
+      "open_mtm": 73144.5,
+      "cumulative_pnl": 108374.5,
+      "return_pct": 27.09
     },
     {
       "date": "2026-12-08",
       "cash": 35230.0,
-      "open_mtm": 75481.25,
-      "cumulative_pnl": 110711.25,
-      "return_pct": 27.68
+      "open_mtm": 73498.75,
+      "cumulative_pnl": 108728.75,
+      "return_pct": 27.18
     },
     {
-      "date": "2026-12-09",
-      "cash": 35230.0,
-      "open_mtm": 75835.5,
-      "cumulative_pnl": 111065.5,
-      "return_pct": 27.77
-    },
-    {
-      "date": "2026-12-10",
-      "cash": 35230.0,
-      "open_mtm": 76498.5,
-      "cumulative_pnl": 111728.5,
-      "return_pct": 27.93
-    },
-    {
-      "date": "2026-12-11",
-      "cash": 35230.0,
-      "open_mtm": 76979.5,
-      "cumulative_pnl": 112209.5,
-      "return_pct": 28.05
-    },
-    {
-      "date": "2026-12-14",
-      "cash": 35230.0,
-      "open_mtm": 77840.75,
-      "cumulative_pnl": 113070.75,
-      "return_pct": 28.27
-    },
-    {
-      "date": "2026-12-15",
-      "cash": 35230.0,
-      "open_mtm": 78825.5,
-      "cumulative_pnl": 114055.5,
-      "return_pct": 28.51
-    },
-    {
-      "date": "2026-12-16",
-      "cash": 35230.0,
-      "open_mtm": 78770.25,
-      "cumulative_pnl": 114000.25,
-      "return_pct": 28.5
-    },
-    {
-      "date": "2026-12-17",
-      "cash": 35230.0,
-      "open_mtm": 79283.75,
-      "cumulative_pnl": 114513.75,
-      "return_pct": 28.63
-    },
-    {
-      "date": "2026-12-18",
-      "cash": 35230.0,
-      "open_mtm": 79560.0,
-      "cumulative_pnl": 114790.0,
-      "return_pct": 28.7
-    },
-    {
-      "date": "2026-12-21",
-      "cash": 35230.0,
-      "open_mtm": 79657.5,
-      "cumulative_pnl": 114887.5,
-      "return_pct": 28.72
+      "date": "2026-12-23",
+      "cash": 39406.25,
+      "open_mtm": 69241.25,
+      "cumulative_pnl": 108647.5,
+      "return_pct": 27.16
     }
   ],
   "trades": [
@@ -12439,6 +12383,244 @@
       "exit_time": "2026-12-07T10:00:09.097865+05:30",
       "entry_order_no": "261207000042077.0",
       "exit_order_no": "261207000088122.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524750PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 39.05,
+      "exit_price": 37.65,
+      "pnl": 91.0,
+      "entry_time": "2026-12-23T09:15:11.423252+05:30",
+      "exit_time": "2026-12-23T10:15:08.639319+05:30",
+      "entry_order_no": "261223000007578.0",
+      "exit_order_no": "261223000136430.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526250CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 24.05,
+      "exit_price": 22.3,
+      "pnl": 113.75,
+      "entry_time": "2026-12-23T09:15:13.665238+05:30",
+      "exit_time": "2026-12-23T10:15:10.825836+05:30",
+      "entry_order_no": "261223000007747.0",
+      "exit_order_no": "261223000136491.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524700PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 32.5,
+      "exit_price": 36.8,
+      "pnl": -279.5,
+      "entry_time": "2026-12-23T10:15:13.245628+05:30",
+      "exit_time": "2026-12-23T10:30:09.963857+05:30",
+      "entry_order_no": "261223000136544.0",
+      "exit_order_no": "261223000163215.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526200CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 26.0,
+      "exit_price": 24.35,
+      "pnl": 107.25,
+      "entry_time": "2026-12-23T10:15:15.598709+05:30",
+      "exit_time": "2026-12-23T10:30:12.247356+05:30",
+      "entry_order_no": "261223000136591.0",
+      "exit_order_no": "261223000163285.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526150CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 28.45,
+      "exit_price": 30.2,
+      "pnl": -113.75,
+      "entry_time": "2026-12-23T10:30:17.214182+05:30",
+      "exit_time": "2026-12-23T10:45:06.825835+05:30",
+      "entry_order_no": "261223000163408.0",
+      "exit_order_no": "261223000181331.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524650PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 31.8,
+      "exit_price": 21.2,
+      "pnl": 689.0,
+      "entry_time": "2026-12-23T10:30:14.679023+05:30",
+      "exit_time": "2026-12-23T13:00:08.916600+05:30",
+      "entry_order_no": "261223000163355.0",
+      "exit_order_no": "261223000328298.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526200CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 25.25,
+      "exit_price": 29.8,
+      "pnl": -295.75,
+      "entry_time": "2026-12-23T10:45:09.504692+05:30",
+      "exit_time": "2026-12-23T13:00:11.156771+05:30",
+      "entry_order_no": "261223000181380.0",
+      "exit_order_no": "261223000328347.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524800PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 31.65,
+      "exit_price": 34.4,
+      "pnl": -178.75,
+      "entry_time": "2026-12-23T13:00:13.637841+05:30",
+      "exit_time": "2026-12-23T14:00:09.109945+05:30",
+      "entry_order_no": "261223000328396.0",
+      "exit_order_no": "261223000393372.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526250CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 24.85,
+      "exit_price": 21.9,
+      "pnl": 191.75,
+      "entry_time": "2026-12-23T13:00:16.099184+05:30",
+      "exit_time": "2026-12-23T14:00:11.342561+05:30",
+      "entry_order_no": "261223000328436.0",
+      "exit_order_no": "261223000393401.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524750PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 29.7,
+      "exit_price": 25.75,
+      "pnl": 256.75,
+      "entry_time": "2026-12-23T14:00:13.747641+05:30",
+      "exit_time": "2026-12-23T14:15:09.334218+05:30",
+      "entry_order_no": "261223000393439.0",
+      "exit_order_no": "261223000408003.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526150CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 31.65,
+      "exit_price": 36.9,
+      "pnl": -341.25,
+      "entry_time": "2026-12-23T14:00:16.170871+05:30",
+      "exit_time": "2026-12-23T14:15:11.752645+05:30",
+      "entry_order_no": "261223000393481.0",
+      "exit_order_no": "261223000408105.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524800PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 28.8,
+      "exit_price": 25.55,
+      "pnl": 211.25,
+      "entry_time": "2026-12-23T14:15:14.167267+05:30",
+      "exit_time": "2026-12-23T14:30:10.092054+05:30",
+      "entry_order_no": "261223000408211.0",
+      "exit_order_no": "261223000437944.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526200CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 30.95,
+      "exit_price": 38.2,
+      "pnl": -471.25,
+      "entry_time": "2026-12-23T14:15:16.696926+05:30",
+      "exit_time": "2026-12-23T14:30:12.444945+05:30",
+      "entry_order_no": "261223000408351.0",
+      "exit_order_no": "261223000437982.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524900PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 33.9,
+      "exit_price": 37.8,
+      "pnl": -253.5,
+      "entry_time": "2026-12-23T14:30:14.889815+05:30",
+      "exit_time": "2026-12-23T14:45:09.535234+05:30",
+      "entry_order_no": "261223000438030.0",
+      "exit_order_no": "261223000457049.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526300CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 26.65,
+      "exit_price": 22.5,
+      "pnl": 269.75,
+      "entry_time": "2026-12-23T14:30:17.722676+05:30",
+      "exit_time": "2026-12-23T14:45:11.782202+05:30",
+      "entry_order_no": "261223000438072.0",
+      "exit_order_no": "261223000457091.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524850PE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 32.45,
+      "exit_price": 36.25,
+      "pnl": -247.0,
+      "entry_time": "2026-12-23T14:45:14.652020+05:30",
+      "exit_time": "2026-12-23T15:15:08.664504+05:30",
+      "entry_order_no": "261223000457154.0",
+      "exit_order_no": "261223000492754.0"
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526250CE",
+      "side": "SHORT_OPTION",
+      "quantity": 65,
+      "entry_price": 26.95,
+      "exit_price": 24.35,
+      "pnl": 169.0,
+      "entry_time": "2026-12-23T14:45:17.169808+05:30",
+      "exit_time": "2026-12-23T15:15:10.913977+05:30",
+      "entry_order_no": "261223000457227.0",
+      "exit_order_no": "261223000492787.0"
     }
   ],
   "open_positions": [
@@ -12502,15 +12684,15 @@
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D2224950PE",
       "quantity": -65,
-      "latest_price": 1.3,
-      "open_mtm": -84.5
+      "latest_price": 64.9,
+      "open_mtm": -4218.5
     },
     {
       "strategy": "Range Strangle",
       "symbol": "NIFTY26D2226850CE",
       "quantity": -65,
-      "latest_price": 0.8,
-      "open_mtm": -52.0
+      "latest_price": 31.95,
+      "open_mtm": -2076.75
     },
     {
       "strategy": "Range Strangle",
@@ -12560,10 +12742,24 @@
       "quantity": -65,
       "latest_price": 0.05,
       "open_mtm": -3.25
+    },
+    {
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710524800PE",
+      "quantity": -65,
+      "latest_price": 30.9,
+      "open_mtm": -2008.5
+    },
+    {
+      "strategy": "Range Strangle",
+      "symbol": "NIFTY2710526150CE",
+      "quantity": -65,
+      "latest_price": 34.6,
+      "open_mtm": -2249.0
     }
   ],
   "audit": {
-    "successful_order_count": 1669,
+    "successful_order_count": 1705,
     "failed_order_count_by_strategy": {
       "Range Strangle": 55,
       "ATM Imbalance": 10
