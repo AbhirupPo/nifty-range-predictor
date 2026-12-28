@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-28",
   "source": "combined_live_order_logs",
   "summary": {
     "total_pnl": 108647.5,
@@ -12761,7 +12761,7 @@
   "audit": {
     "successful_order_count": 1705,
     "failed_order_count_by_strategy": {
-      "Range Strangle": 55,
+      "Range Strangle": 76,
       "ATM Imbalance": 10
     },
     "priced_order_report": "/home/ubuntu/trading/nifty-range-predictor-private/reports/combined_live_priced_orders.csv"
